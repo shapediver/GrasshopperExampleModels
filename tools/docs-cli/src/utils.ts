@@ -169,5 +169,20 @@ export function createAppUrl(slug: string, appLink: boolean | string): string | 
     return null;
 }
 
-/** A regular expression to match markdown anchors in the format of `[anchor]: #`. */
-export const MDBOOK_ANCHOR_REGEX = new RegExp(/^\[([^\]]+)\]: #$/, 'gm');
+/**
+ * A regular expression to match markdown anchors in the format of `[anchor]: #`. An optional
+ * quoted title (`[anchor]: # "..."`) is captured as group 2; it is only allowed on the
+ * filtered-table marker.
+ */
+export const MDBOOK_ANCHOR_REGEX = new RegExp(/^\[([^\]]+)\]: #(?: "([^"]*)")?$/, 'gm');
+
+/**
+ * Reserved anchor name. When a definitions file contains `[filtered-table]: #`, all examples of
+ * the chapter are rendered into one table, and the examples' `anchor` values become filters.
+ * It cannot be combined with other anchors in the same file, and no example may use it as anchor.
+ *
+ * `[filtered-table]: # "02-Inputs 03-Outputs"` additionally merges the examples of the listed
+ * sibling folders into the table. Those folders keep their examples.json and model files but must
+ * not have their own definitions.md.
+ */
+export const FILTERED_TABLE_ANCHOR = 'filtered-table';

@@ -1,3 +1,3 @@
 # JSON
 
-[json]: #
+[filtered-table]: #

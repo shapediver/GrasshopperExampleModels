@@ -9,5 +9,6 @@ title = "ShapeDiver Tutorials"
 default-theme = "light"
 preferred-dark-theme = "light"
 additional-css = ["theme/custom.css"]
+additional-js = ["theme/example-filter.js"]
 
 [preprocessor.external-links]

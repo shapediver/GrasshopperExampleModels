@@ -25,6 +25,8 @@ The source of truth for example metadata is `src/**/examples.json`. Markdown tab
 - Update `examples.json` when changing example metadata.
 - Add only additional explanatory text manually to Markdown files.
 - Do not manually create or edit generated markdown tables; they are generated via GitHub workflows.
+- Each `[anchor]: #` line in `definitions.md` is replaced by a table of the examples whose `anchor` matches. Alternatively, a chapter can use a single `[filtered-table]: #` line: all its examples are then rendered into one table, with one filter button per `anchor` (label derived from the anchor, e.g. `full-workflows` → "Full workflows"). Filters are linkable via the URL hash, e.g. `definitions.html#components`. If a chapter has only one anchor, no filter bar is shown; it appears automatically once a second anchor is used. All chapters currently use `[filtered-table]: #`.
+- A page can also list other chapter folders whose examples are merged into its table, e.g. `[filtered-table]: # "02-Inputs 03-Outputs 04-Display"` in `01-Basics/definitions.md`. The listed folders keep their `examples.json` and model files (so model processing and file URLs are unchanged) but have no `definitions.md` and no entry in `SUMMARY.md`. Table generation fails if a folder with `examples.json` has neither its own page nor a page that includes it.
 
 ### Commands
 

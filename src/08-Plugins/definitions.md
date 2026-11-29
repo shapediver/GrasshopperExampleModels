@@ -1,3 +1,3 @@
 # Plugins & Integrations
 
-[plugins]: #
+[filtered-table]: #

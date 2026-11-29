@@ -1,3 +1,3 @@
 # Attributes
 
-[attributes]: #
+[filtered-table]: #

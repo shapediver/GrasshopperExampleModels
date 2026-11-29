@@ -1,6 +1,6 @@
 {
     "BETA-DynamicSlidersTutorial.ghx": {
-        "anchor": "dynamic",
+        "anchor": "dynamic-inputs",
         "slug": "beta-dynamicsliderstutorial",
         "title": "Beta - Dynamic Sliders",
         "description": "Beta - Dynamic Sliders",
@@ -14,7 +14,7 @@
         "files": {}
     },
     "BETA-DynamicValueListsTutorial.ghx": {
-        "anchor": "dynamic",
+        "anchor": "dynamic-inputs",
         "slug": "beta-dynamicvalueliststutorial",
         "title": "Beta - Dynamic Value Lists",
         "description": "Beta - Dynamic Value Lists",
@@ -28,7 +28,7 @@
         "files": {}
     },
     "BETA-DynamicPointsInput.ghx": {
-        "anchor": "dynamic",
+        "anchor": "dynamic-inputs",
         "slug": "beta-dynamicpointsinput",
         "title": "Beta - Dynamic Points Input",
         "description": "Beta - Dynamic Points Input",
@@ -56,7 +56,7 @@
         "files": {}
     },
     "BETA-SearchableValueList.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-searchablevaluelist-1",
         "title": "Beta - Searchable Value Lists",
         "description": "Beta - Searchable Value Lists",
@@ -70,7 +70,7 @@
         "files": {}
     },
     "BETA-MultilineTextInput.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-multilinetextinput",
         "title": "Beta - Multiline Text Inputs",
         "description": "Beta - Multiline Text Inputs",
@@ -84,7 +84,7 @@
         "files": {}
     },
     "BETA-InstancesTutorial1-Controller.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-instancestutorial1-controller",
         "title": "Beta - Instances",
         "description": "Control Instances of other ShapeDiver Models",
@@ -100,7 +100,7 @@
         }
     },
     "BETA-SoundAction.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-soundaction",
         "title": "Beta - Play a Sound",
         "description": "Beta - Play a Sound",
@@ -114,7 +114,7 @@
         "files": {}
     },
     "BETA-ExportWithState.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-exportwithstate",
         "title": "Beta - Loop Model States",
         "description": "Beta - Loop Model State Values back to Grasshopper",
@@ -128,7 +128,7 @@
         "files": {}
     },
     "BETA-FormWidget.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-formwidget",
         "title": "Beta - Form widget",
         "description": "Beta - Form widget",
@@ -142,7 +142,7 @@
         "files": {}
     },
     "BETA-SavedStatesWidget.ghx": {
-        "anchor": "beta",
+        "anchor": "misc",
         "slug": "beta-savedstateswidget",
         "title": "Beta - Saved States Widget",
         "description": "Beta - Saved States Widget",

@@ -1,3 +1,3 @@
 # Images
 
-[images]: #
+[filtered-table]: #

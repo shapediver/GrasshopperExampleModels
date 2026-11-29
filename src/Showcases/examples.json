@@ -1,6 +1,6 @@
 {
     "2410A-Webinar_BarcelonaNeighbourhood.ghx": {
-        "anchor": "webinar",
+        "anchor": "webinar-examples",
         "slug": "webinar-2410-a-barcelonaneighbourhood",
         "title": "Barcelona Neighborhood Analysis",
         "description": "[🎥 Fall '24 Update](https://www.youtube.com/watch?v=Rnu86ss0qT4): Barcelona Neighborhood Analysis (Interactions components and Dynamic Parameters)",
@@ -14,7 +14,7 @@
         "files": {}
     },
     "2410B-Webinar_ModularCabinets.ghx": {
-        "anchor": "webinar",
+        "anchor": "webinar-examples",
         "slug": "webinar-2410-b-modularcabinets",
         "title": "Modular cabinets configurator",
         "description": "[🎥 Fall '24 Update](https://www.youtube.com/watch?v=Rnu86ss0qT4): Modular cabinets configurator (Interactions components and Dynamic Parameters)",
@@ -28,7 +28,7 @@
         "files": {}
     },
     "2503A-Webinar_SpecklePavillion.ghx": {
-        "anchor": "webinar",
+        "anchor": "webinar-examples",
         "slug": "2503a-speckle-pavillion",
         "title": "Speckle Pavillion",
         "description": "[🎥 Spring '25 Update](https://shapediver.com/blog/shapediver-spring-25-update-live-webinar): Speckle pavillion",
@@ -42,7 +42,7 @@
         "files": {}
     },
     "2503B-Webinar_ShopifyWorkflow.ghx": {
-        "anchor": "webinar",
+        "anchor": "webinar-examples",
         "slug": "2503b-shopifyworkflow",
         "title": "Shopify Workflow",
         "description": "[🎥 Spring '25 Update](https://www.youtube.com/watch?v=mAy7dLjXbGA): Shopify workflow",
@@ -59,7 +59,7 @@
         }
     },
     "2605-Webinar_NewAppBuilderFeatures.ghx": {
-        "anchor": "webinar",
+        "anchor": "webinar-examples",
         "slug": "webinar-2605-newappbuilderfeatures",
         "title": "Food4Rhino '26 Update",
         "description": "[🎥 Food4Rhino '26 Update](https://www.youtube.com/watch?v=A5qYzP4X_W4)",
@@ -73,7 +73,7 @@
         "files": {}
     },
     "DEMO-ModularCabinets.ghx": {
-        "anchor": "advanced",
+        "anchor": "advanced-demos",
         "slug": "demo-modularcabinets",
         "title": "Demo - Modular Cabinets",
         "description": "A new version of the 2410B model, making use of convenient parameter overrides and reset values instead of dynamic parameters.",
@@ -87,7 +87,7 @@
         "files": {}
     },
     "DEMO-UrbanFrame.ghx": {
-        "anchor": "advanced",
+        "anchor": "advanced-demos",
         "slug": "demo-urbanframe",
         "title": "Demo - Urban Frame",
         "description": "A district planning App with an AI Agent supporting design space exploration.",

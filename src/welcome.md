@@ -24,9 +24,6 @@
 
 <div class="category-filter">
 <a href="01-Basics/definitions.html">Basics</a>
-<a href="02-Inputs/definitions.html">Inputs</a>
-<a href="03-Outputs/definitions.html">Outputs</a>
-<a href="04-Display/definitions.html">Display</a>
 <a href="05-Images/definitions.html">Images</a>
 <a href="06-JSON/definitions.html">JSON</a>
 <a href="07-Attributes/definitions.html">Attributes</a>

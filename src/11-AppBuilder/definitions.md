@@ -1,17 +1,5 @@
 # App Builder
 
-Some examples using [App Builder](https://help.shapediver.com/doc/shapediver-app-builder).
+Some examples using [App Builder](https://help.shapediver.com/doc/shapediver-app-builder). Use the filters to narrow the list down to a topic.
 
-## Full workflows
-
-[workflows]: #
-
-
-## Components
-
-[components]: #
-
-
-## Interaction inputs in App Builder
-
-[interaction]: #
+[filtered-table]: #

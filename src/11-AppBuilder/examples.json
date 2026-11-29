@@ -1,6 +1,6 @@
 {
     "11A-AppBuilder_Tutorial1.ghx": {
-        "anchor": "workflows",
+        "anchor": "full-workflows",
         "slug": "appbuilder-tutorial1-simpleexample",
         "title": "App Builder Tutorial 1",
         "description": "App Builder 1 - Basic Tutorial",
@@ -14,7 +14,7 @@
         "files": {}
     },
     "11B-AppBuilder_Tutorial2.ghx": {
-        "anchor": "workflows",
+        "anchor": "full-workflows",
         "slug": "appbuilder-tutorial2-contextualui",
         "title": "App Builder Tutorial 2",
         "description": "App Builder 2 - Contextual UI",
@@ -30,7 +30,7 @@
         }
     },
     "11C-AppBuilder_Tutorial3.ghx": {
-        "anchor": "workflows",
+        "anchor": "full-workflows",
         "slug": "appbuilder-tutorial3-imagewidget",
         "title": "App Builder Tutorial 3",
         "description": "App Builder 3 - Link Exports with Image Widgets",
@@ -46,7 +46,7 @@
         }
     },
     "11D-AppBuilder_Tutorial4.ghx": {
-        "anchor": "workflows",
+        "anchor": "full-workflows",
         "slug": "appbuilder-tutorial4-charts",
         "title": "App Builder Tutorial 4",
         "description": "App Builder 4 - Charts and Graphs",
@@ -60,7 +60,7 @@
         "files": {}
     },
     "11E-ParameterAndExportControls.ghx": {
-        "anchor": "components",
+        "anchor": "controls",
         "slug": "11e-parameterandexportcontrols",
         "title": "Parameter and Export Controls",
         "description": "Parameter and Export Controls",
@@ -74,7 +74,7 @@
         "files": {}
     },
     "11F-ActionControl.ghx": {
-        "anchor": "components",
+        "anchor": "controls",
         "slug": "11f-actioncontrol",
         "title": "Action Control",
         "description": "Action Control",
@@ -88,7 +88,7 @@
         "files": {}
     },
     "11G-AccordionAndStackWidgets.ghx": {
-        "anchor": "components",
+        "anchor": "layout",
         "slug": "11g-accordionandstackwidgets",
         "title": "Accordion and Stack Widgets",
         "description": "Accordion and Stack Widgets",
@@ -102,7 +102,7 @@
         "files": {}
     },
     "11H-FloatingContainer2d.ghx": {
-        "anchor": "components",
+        "anchor": "layout",
         "slug": "11h-floatingcontainer2d",
         "title": "Floating Container 2d",
         "description": "Floating container attached to a 2d location on the viewer canvas",
@@ -116,7 +116,7 @@
         "files": {}
     },
     "11I-FloatingContainer3d.ghx": {
-        "anchor": "components",
+        "anchor": "layout",
         "slug": "11i-floatingcontainer3d",
         "title": "Floating Container 3d",
         "description": "Floating container attached to a 3d location in the viewer scene",
@@ -130,7 +130,7 @@
         "files": {}
     },
     "11J-ParameterValueSources.ghx": {
-        "anchor": "components",
+        "anchor": "controls",
         "slug": "11j-parametervaluesources",
         "title": "Parameter Value Sources",
         "description": "Parameter value sources: screenshot and model state included in an email export",
@@ -144,7 +144,7 @@
         "files": {}
     },
     "11K-CameraAction.ghx": {
-        "anchor": "components",
+        "anchor": "actions",
         "slug": "2m-cameraaction",
         "title": "Camera Action",
         "description": "Camera Action - Preset, Custom View, Camera Path and Zoom",
@@ -158,7 +158,7 @@
         "files": {}
     },
     "../02-Inputs/2D-SelectionInput_Basic.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2d-selectioninput-tutorial1",
         "title": "Selection Input Tutorial 1",
         "description": "Selection Input 1 - Basic Tutorial",
@@ -172,7 +172,7 @@
         "files": {}
     },
     "../02-Inputs/2E-SelectionInput_Advanced.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2e-selectioninput-tutorial2",
         "title": "Selection Input Tutorial 2",
         "description": "Selection Input 2 - Influence Geometry and Context",
@@ -186,7 +186,7 @@
         "files": {}
     },
     "../02-Inputs/2F-GumballInput_Basic.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2f-minimalgumballexample",
         "title": "Gumball Input Tutorial 1",
         "description": "Gumball Input 1 - Basic Tutorial",
@@ -200,7 +200,7 @@
         "files": {}
     },
     "../02-Inputs/2G-GumballInput_Tutorial1.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2g-gumballinput-tutorial1",
         "title": "Gumball Input Tutorial 2",
         "description": "Gumball Input 2 - Loop Transformations",
@@ -214,7 +214,7 @@
         "files": {}
     },
     "../02-Inputs/2H-Gumballinput_Tutorial2.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2h-gumballinput-tutorial2-3",
         "title": "Gumball Input Tutorial 3",
         "description": "Gumball Input 3 - Dynamic Transformable Objects",
@@ -228,7 +228,7 @@
         "files": {}
     },
     "../02-Inputs/2I-PointsInputBasicTutorial.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2i-pointsinputsimpleexample",
         "title": "Points Input Tutorial 1",
         "description": "Points Input 1 - Basic Tutorial",
@@ -242,7 +242,7 @@
         "files": {}
     },
     "../02-Inputs/2J-PointsInputGeometryConstraints.ghx": {
-        "anchor": "interaction",
+        "anchor": "interaction-inputs",
         "slug": "2j-pointsinputgeometryconstraints",
         "title": "Points Input Tutorial 2",
         "description": "Points Input 2 - Geometry Constraints",
