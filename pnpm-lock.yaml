@@ -39,11 +39,11 @@ importers:
   tools/docs-cli:
     dependencies:
       '@shapediver/sdk.geometry-api-sdk-v2':
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.4.0
+        version: 4.4.0
       '@shapediver/sdk.platform-api-sdk-v1':
-        specifier: 3.0.2
-        version: 3.0.2
+        specifier: 3.4.0
+        version: 3.4.0
       zod:
         specifier: 4.3.6
         version: 4.3.6
@@ -265,17 +265,17 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@shapediver/api.platform-api-dto-v1@3.0.2':
-    resolution: {integrity: sha512-u3wRRT2rVJ27FhDdbhaxhHGlyMJNghpEuYgEQW1BQolRWt1tleFOQiRng15imqIiAnk9VYbmw+O2GqcAi4+0Lg==}
+  '@shapediver/api.platform-api-dto-v1@3.4.0':
+    resolution: {integrity: sha512-rzsJfOmtWEX2b7Y+MI9v25Jx/EctQqeoHiznopU4CNpPE++fl5SuhuqjqGGpWTh7m1NHPFZihW1s794NuLJnSQ==}
 
-  '@shapediver/sdk.geometry-api-sdk-v2@4.0.0':
-    resolution: {integrity: sha512-f8+nYUdjNUG9Hqzf+aLjuiEaeSA0g7Zx6qSoIql3D17aHmi/CM7zTFEx5rS9lhjdL0cO8+oJepziKhfoYp0+Ug==}
+  '@shapediver/sdk.geometry-api-sdk-v2@4.2.2':
+    resolution: {integrity: sha512-Eqz3xuVFgeTiGncI5ZzjxLs39scaffndzEGv6dyT/4nULBlVR1pdU/d7SRAcawhl/5UcTFlJExVlorwv/d/Lug==}
 
-  '@shapediver/sdk.geometry-api-sdk-v2@4.1.0':
-    resolution: {integrity: sha512-udekDtRBTsFe4MQrj60mXGAJ/BCqpQr9KGsZvr7VisqoGXMpgzqA5YsE7rSNAV0e6Hj4OGgbt/09EA2VQpb0pQ==}
+  '@shapediver/sdk.geometry-api-sdk-v2@4.4.0':
+    resolution: {integrity: sha512-zWJFfvTPQkTa3y1A31gdR/Os0eNZL06RNHguUliUNyaroBHF/woi70myP23ThiAx642EQ1elLCrlXVbfC/86GQ==}
 
-  '@shapediver/sdk.platform-api-sdk-v1@3.0.2':
-    resolution: {integrity: sha512-+izaDeSqBEPB8mtO07xFt8vX8JoKvN2YU2Y5JR0SvESBMAfUeYW3I1gVI6rvy5jQTb0e6zFW/3kOymfcfyr8oQ==}
+  '@shapediver/sdk.platform-api-sdk-v1@3.4.0':
+    resolution: {integrity: sha512-xHHk8gfp4MiVp0EBWjOv4i0OZ6njuCL+QeK2yh7ze1bTY2yP5RaCmnxxuYtJ/WjOKvSyfDzt7VXICShaQIMo0w==}
     engines: {node: '>=18'}
 
   '@types/esrecurse@4.3.1':
@@ -800,19 +800,19 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@shapediver/api.platform-api-dto-v1@3.0.2':
+  '@shapediver/api.platform-api-dto-v1@3.4.0':
     dependencies:
       '@types/q': 1.5.8
       chargebee-typescript: 2.53.0
 
-  '@shapediver/sdk.geometry-api-sdk-v2@4.0.0': {}
+  '@shapediver/sdk.geometry-api-sdk-v2@4.2.2': {}
 
-  '@shapediver/sdk.geometry-api-sdk-v2@4.1.0': {}
+  '@shapediver/sdk.geometry-api-sdk-v2@4.4.0': {}
 
-  '@shapediver/sdk.platform-api-sdk-v1@3.0.2':
+  '@shapediver/sdk.platform-api-sdk-v1@3.4.0':
     dependencies:
-      '@shapediver/api.platform-api-dto-v1': 3.0.2
-      '@shapediver/sdk.geometry-api-sdk-v2': 4.0.0
+      '@shapediver/api.platform-api-dto-v1': 3.4.0
+      '@shapediver/sdk.geometry-api-sdk-v2': 4.2.2
       jwt-decode: 3.1.2
 
   '@types/esrecurse@4.3.1': {}

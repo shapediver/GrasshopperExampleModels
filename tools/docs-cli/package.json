@@ -9,8 +9,8 @@
         "list-denied-models": "tsx src/listDeniedModels.ts"
     },
     "dependencies": {
-        "@shapediver/sdk.geometry-api-sdk-v2": "4.1.0",
-        "@shapediver/sdk.platform-api-sdk-v1": "3.0.2",
+        "@shapediver/sdk.geometry-api-sdk-v2": "4.4.0",
+        "@shapediver/sdk.platform-api-sdk-v1": "3.4.0",
         "zod": "4.3.6"
     }
 }
