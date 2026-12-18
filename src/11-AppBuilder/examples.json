@@ -171,6 +171,34 @@
         "ghFiles": {},
         "files": {}
     },
+    "11M-SetContainerVisibility.ghx": {
+        "anchor": "actions",
+        "slug": "11m-setcontainervisibility",
+        "title": "Set Container Visibility Action",
+        "description": "Set Container Visibility Action - Open, close or toggle App containers from buttons",
+        "modelLink": false,
+        "appLink": true,
+        "rating": 2,
+        "docLink": "https://help.shapediver.com/doc/set-container-visibility-action",
+        "videoLink": false,
+        "thumbnail": "",
+        "ghFiles": {},
+        "files": {}
+    },
+    "11N-ToolbarContainer.ghx": {
+        "anchor": "layout",
+        "slug": "11n-toolbarcontainer",
+        "title": "Toolbar Container",
+        "description": "Toolbar Containers with action buttons, panels and an action menu on the sides of the viewer",
+        "modelLink": false,
+        "appLink": true,
+        "rating": 2,
+        "docLink": "https://help.shapediver.com/doc/toolbar",
+        "videoLink": false,
+        "thumbnail": "",
+        "ghFiles": {},
+        "files": {}
+    },
     "../02-Inputs/2D-SelectionInput_Basic.ghx": {
         "anchor": "interaction-inputs",
         "slug": "2d-selectioninput-tutorial1",
