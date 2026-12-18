@@ -945,11 +945,12 @@ async function getPlatformModel(
         cachePlatformModel(cache, model, idOrSlug);
         return model;
     } catch (error) {
-        if (isNotFoundError(error)) {
+        const status = httpStatus(error);
+        if (status === 404) {
             cache.set(idOrSlug, null);
             return null;
         }
-        if (isPBForbiddenResponseError(error)) {
+        if (status === 403) {
             throw new Error(
                 `No permission to get ShapeDiver model '${idOrSlug}'. If this is a new example, choose a slug that is not already taken by another account.`,
                 { cause: error }
@@ -1093,13 +1094,13 @@ function printJson(result: ProcessResult): void {
     process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
 }
 
-function isNotFoundError(error: unknown): boolean {
+function httpStatus(error: unknown): number | undefined {
     if (typeof error !== 'object' || error === null) {
-        return false;
+        return undefined;
     }
 
     const maybeError = error as { http_status_code?: number };
-    return maybeError.http_status_code === 404;
+    return maybeError.http_status_code;
 }
 
 function cachePlatformModel(
